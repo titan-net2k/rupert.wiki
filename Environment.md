@@ -1,7 +1,7 @@
 ### Rails
-`bundle install (--local)`
-`bundle exec rails db:environment:set RAILS_ENV=development db:drop`
-`bundle exec rails db:create db:migrate db:seed`
+`bundle install (--local)
+bundle exec rails db:environment:set RAILS_ENV=development db:drop
+bundle exec rails db:create db:migrate db:seed`
 
 ### Local Database
 `docker-compose up`
